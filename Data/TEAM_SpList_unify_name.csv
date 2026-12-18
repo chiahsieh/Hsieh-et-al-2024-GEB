@@ -1,0 +1,528 @@
+Sci_name,site_name,site_code,Genus,Class,Sci_name_trait,Sci_name_phylo
+Arctictis_binturong,Bukit Barisan,BBS,Arctictis,Mammalia,Arctictis_binturong,Arctictis_binturong
+Argusianus_argus,Bukit Barisan,BBS,Argusianus,Aves,Argusianus_argus,Argusianus_argus
+Capricornis_sumatraensis,Bukit Barisan,BBS,Capricornis,Mammalia,Capricornis_sumatraensis,Capricornis_sumatraensis
+Pardofelis_temminckii,Bukit Barisan,BBS,Pardofelis,Mammalia,Catopuma_temminckii,Catopuma_temminckii
+Chalcophaps_indica,Bukit Barisan,BBS,Chalcophaps,Aves,Chalcophaps_indica,Chalcophaps_indica
+Cuon_alpinus,Bukit Barisan,BBS,Cuon,Mammalia,Cuon_alpinus,Cuon_alpinus
+Cynogale_bennettii,Bukit Barisan,BBS,Cynogale,Mammalia,Cynogale_bennettii,Cynogale_bennettii
+Echinosorex_gymnura,Bukit Barisan,BBS,Echinosorex,Mammalia,Echinosorex_gymnura,Echinosorex_gymnura
+Elephas_maximus,Bukit Barisan,BBS,Elephas,Mammalia,Elephas_maximus,Elephas_maximus
+Gallus_gallus,Bukit Barisan,BBS,Gallus,Aves,Gallus_gallus,Gallus_gallus
+Helarctos_malayanus,Bukit Barisan,BBS,Helarctos,Mammalia,Helarctos_malayanus,Helarctos_malayanus
+Hemigalus_derbyanus,Bukit Barisan,BBS,Hemigalus,Mammalia,Hemigalus_derbyanus,Hemigalus_derbyanus
+Herpestes_brachyurus,Bukit Barisan,BBS,Herpestes,Mammalia,Herpestes_brachyurus,Herpestes_brachyurus
+Hystrix_brachyura,Bukit Barisan,BBS,Hystrix,Mammalia,Hystrix_brachyura,Hystrix_brachyura
+Lariscus_insignis,Bukit Barisan,BBS,Lariscus,Mammalia,Lariscus_insignis,Lariscus_insignis
+Lutra_lutra,Bukit Barisan,BBS,Lutra,Mammalia,Lutra_lutra,Lutra_lutra
+Macaca_fascicularis,Bukit Barisan,BBS,Macaca,Mammalia,Macaca_fascicularis,Macaca_fascicularis
+Macaca_nemestrina,Bukit Barisan,BBS,Macaca,Mammalia,Macaca_nemestrina,Macaca_nemestrina
+Manis_javanica,Bukit Barisan,BBS,Manis,Mammalia,Manis_javanica,Manis_javanica
+Muntiacus_montanus,Bukit Barisan,BBS,Muntiacus,Mammalia,Muntiacus_montanus,Muntiacus_montanus
+Muntiacus_muntjak,Bukit Barisan,BBS,Muntiacus,Mammalia,Muntiacus_muntjak,Muntiacus_muntjak
+Paguma_larvata,Bukit Barisan,BBS,Paguma,Mammalia,Paguma_larvata,Paguma_larvata
+Panthera_tigris,Bukit Barisan,BBS,Panthera,Mammalia,Panthera_tigris,Panthera_tigris
+Paradoxurus_hermaphroditus,Bukit Barisan,BBS,Paradoxurus,Mammalia,Paradoxurus_hermaphroditus,Paradoxurus_hermaphroditus
+Pardofelis_marmorata,Bukit Barisan,BBS,Pardofelis,Mammalia,Pardofelis_marmorata,Pardofelis_marmorata
+Prionailurus_bengalensis,Bukit Barisan,BBS,Prionailurus,Mammalia,Prionailurus_bengalensis,Prionailurus_bengalensis
+Prionodon_linsang,Bukit Barisan,BBS,Prionodon,Mammalia,Prionodon_linsang,Prionodon_linsang
+Rollulus_rouloul,Bukit Barisan,BBS,Rollulus,Aves,Rollulus_rouloul,Rollulus_rouloul
+Rusa_unicolor,Bukit Barisan,BBS,Rusa,Mammalia,Rusa_unicolor,Rusa_unicolor
+Sus_scrofa,Bukit Barisan,BBS,Sus,Mammalia,Sus_scrofa,Sus_scrofa
+Tapirus_indicus,Bukit Barisan,BBS,Tapirus,Mammalia,Tapirus_indicus,Tapirus_indicus
+Tragulus_kanchil,Bukit Barisan,BBS,Tragulus,Mammalia,Tragulus_kanchil,Tragulus_kanchil
+Tragulus_napu,Bukit Barisan,BBS,Tragulus,Mammalia,Tragulus_napu,Tragulus_napu
+Trichys_fasciculata,Bukit Barisan,BBS,Trichys,Mammalia,Trichys_fasciculata,Trichys_fasciculata
+Tupaia_tana,Bukit Barisan,BBS,Tupaia,Mammalia,Tupaia_tana,Tupaia_tana
+Aramides_cajaneus,Barro Colorado Nature Monument - Soberania National Park,BCI,Aramides,Aves,Aramides_cajanea,Aramides_cajanea
+Cabassous_centralis,Barro Colorado Nature Monument - Soberania National Park,BCI,Cabassous,Mammalia,Cabassous_centralis,Cabassous_centralis
+Canis_latrans,Barro Colorado Nature Monument - Soberania National Park,BCI,Canis,Mammalia,Canis_latrans,Canis_latrans
+Crax_rubra,Barro Colorado Nature Monument - Soberania National Park,BCI,Crax,Aves,Crax_rubra,Crax_rubra
+Crypturellus_soui,Barro Colorado Nature Monument - Soberania National Park,BCI,Crypturellus,Aves,Crypturellus_soui,Crypturellus_soui
+Cuniculus_paca,Barro Colorado Nature Monument - Soberania National Park,BCI,Cuniculus,Mammalia,Cuniculus_paca,Cuniculus_paca
+Dasyprocta_punctata,Barro Colorado Nature Monument - Soberania National Park,BCI,Dasyprocta,Mammalia,Dasyprocta_punctata,Dasyprocta_punctata
+Dasypus_novemcinctus,Barro Colorado Nature Monument - Soberania National Park,BCI,Dasypus,Mammalia,Dasypus_novemcinctus,Dasypus_novemcinctus
+Didelphis_marsupialis,Barro Colorado Nature Monument - Soberania National Park,BCI,Didelphis,Mammalia,Didelphis_marsupialis,Didelphis_marsupialis
+Eira_barbara,Barro Colorado Nature Monument - Soberania National Park,BCI,Eira,Mammalia,Eira_barbara,Eira_barbara
+Galictis_vittata,Barro Colorado Nature Monument - Soberania National Park,BCI,Galictis,Mammalia,Galictis_vittata,Galictis_vittata
+Geotrygon_montana,Barro Colorado Nature Monument - Soberania National Park,BCI,Geotrygon,Aves,Geotrygon_montana,Geotrygon_montana
+Puma_yagouaroundi,Barro Colorado Nature Monument - Soberania National Park,BCI,Puma,Mammalia,Herpailurus_yagouaroundi,Herpailurus_yagouaroundi
+Hoplomys_gymnurus,Barro Colorado Nature Monument - Soberania National Park,BCI,Hoplomys,Mammalia,Hoplomys_gymnurus,Hoplomys_gymnurus
+Hydrochoerus_isthmius,Barro Colorado Nature Monument - Soberania National Park,BCI,Hydrochoerus,Mammalia,Hydrochoerus_isthmius,Hydrochoerus_isthmius
+Leopardus_pardalis,Barro Colorado Nature Monument - Soberania National Park,BCI,Leopardus,Mammalia,Leopardus_pardalis,Leopardus_pardalis
+Leopardus_wiedii,Barro Colorado Nature Monument - Soberania National Park,BCI,Leopardus,Mammalia,Leopardus_wiedii,Leopardus_wiedii
+Leptotila_cassini,Barro Colorado Nature Monument - Soberania National Park,BCI,Leptotila,Aves,Leptotila_cassini,Leptotila_cassini
+Leptotila_verreauxi,Barro Colorado Nature Monument - Soberania National Park,BCI,Leptotila,Aves,Leptotila_verreauxi,Leptotila_verreauxi
+Mazama_temama,Barro Colorado Nature Monument - Soberania National Park,BCI,Mazama,Mammalia,Mazama_temama,Mazama_temama
+Metachirus_nudicaudatus,Barro Colorado Nature Monument - Soberania National Park,BCI,Metachirus,Mammalia,Metachirus_nudicaudatus,Metachirus_nudicaudatus
+Nasua_narica,Barro Colorado Nature Monument - Soberania National Park,BCI,Nasua,Mammalia,Nasua_narica,Nasua_narica
+Neomorphus_geoffroyi,Barro Colorado Nature Monument - Soberania National Park,BCI,Neomorphus,Aves,Neomorphus_geoffroyi,Neomorphus_geoffroyi
+Odocoileus_virginianus,Barro Colorado Nature Monument - Soberania National Park,BCI,Odocoileus,Mammalia,Odocoileus_virginianus,Odocoileus_virginianus
+Odontophorus_gujanensis,Barro Colorado Nature Monument - Soberania National Park,BCI,Odontophorus,Aves,Odontophorus_gujanensis,Odontophorus_gujanensis
+Pecari_tajacu,Barro Colorado Nature Monument - Soberania National Park,BCI,Pecari,Mammalia,Pecari_tajacu,Pecari_tajacu
+Penelope_purpurascens,Barro Colorado Nature Monument - Soberania National Park,BCI,Penelope,Aves,Penelope_purpurascens,Penelope_purpurascens
+Philander_opossum,Barro Colorado Nature Monument - Soberania National Park,BCI,Philander,Mammalia,Philander_opossum,Philander_opossum
+Procyon_cancrivorus,Barro Colorado Nature Monument - Soberania National Park,BCI,Procyon,Mammalia,Procyon_cancrivorus,Procyon_cancrivorus
+Proechimys_semispinosus,Barro Colorado Nature Monument - Soberania National Park,BCI,Proechimys,Mammalia,Proechimys_semispinosus,Proechimys_semispinosus
+Sciurus_granatensis,Barro Colorado Nature Monument - Soberania National Park,BCI,Sciurus,Mammalia,Sciurus_granatensis,Sciurus_granatensis
+Sylvilagus_brasiliensis,Barro Colorado Nature Monument - Soberania National Park,BCI,Sylvilagus,Mammalia,Sylvilagus_brasiliensis,Sylvilagus_brasiliensis
+Tamandua_mexicana,Barro Colorado Nature Monument - Soberania National Park,BCI,Tamandua,Mammalia,Tamandua_mexicana,Tamandua_mexicana
+Tapirus_bairdii,Barro Colorado Nature Monument - Soberania National Park,BCI,Tapirus,Mammalia,Tapirus_bairdii,Tapirus_bairdii
+Tinamus_major,Barro Colorado Nature Monument - Soberania National Park,BCI,Tinamus,Aves,Tinamus_major,Tinamus_major
+Cercopithecus_lhoesti,Bwindi Impenetrable Forest,BIF,Cercopithecus,Mammalia,Allochrocebus_lhoesti,Cercopithecus_lhoesti
+Atherurus_africanus,Bwindi Impenetrable Forest,BIF,Atherurus,Mammalia,Atherurus_africanus,Atherurus_africanus
+Atilax_paludinosus,Bwindi Impenetrable Forest,BIF,Atilax,Mammalia,Atilax_paludinosus,Atilax_paludinosus
+Canis_adustus,Bwindi Impenetrable Forest,BIF,Canis,Mammalia,Canis_adustus,Canis_adustus
+Caracal_aurata,Bwindi Impenetrable Forest,BIF,Caracal,Mammalia,Caracal_aurata,Caracal_aurata
+Cephalophus_nigrifrons,Bwindi Impenetrable Forest,BIF,Cephalophus,Mammalia,Cephalophus_nigrifrons,Cephalophus_nigrifrons
+Cephalophus_silvicultor,Bwindi Impenetrable Forest,BIF,Cephalophus,Mammalia,Cephalophus_silvicultor,Cephalophus_silvicultor
+Cephalophus_weynsi,Bwindi Impenetrable Forest,BIF,Cephalophus,Mammalia,Cephalophus_weynsi,Cephalophus_weynsi
+Cercopithecus_mitis,Bwindi Impenetrable Forest,BIF,Cercopithecus,Mammalia,Cercopithecus_mitis,Cercopithecus_mitis
+Civettictis_civetta,Bwindi Impenetrable Forest,BIF,Civettictis,Mammalia,Civettictis_civetta,Civettictis_civetta
+Cricetomys_emini,Bwindi Impenetrable Forest,BIF,Cricetomys,Mammalia,Cricetomys_emini,Cricetomys_emini
+Cricetomys_gambianus,Bwindi Impenetrable Forest,BIF,Cricetomys,Mammalia,Cricetomys_gambianus,Cricetomys_gambianus
+Francolinus_nobilis,Bwindi Impenetrable Forest,BIF,Francolinus,Aves,Francolinus_nobilis,Francolinus_nobilis
+Funisciurus_pyrropus,Bwindi Impenetrable Forest,BIF,Funisciurus,Mammalia,Funisciurus_pyrropus,Funisciurus_pyrropus
+Genetta_servalina,Bwindi Impenetrable Forest,BIF,Genetta,Mammalia,Genetta_servalina,Genetta_servalina
+Gorilla_beringei,Bwindi Impenetrable Forest,BIF,Gorilla,Mammalia,Gorilla_beringei,Gorilla_beringei
+Guttera_pucherani,Bwindi Impenetrable Forest,BIF,Guttera,Aves,Guttera_pucherani,Guttera_pucherani
+Leptailurus_serval,Bwindi Impenetrable Forest,BIF,Leptailurus,Mammalia,Leptailurus_serval,Leptailurus_serval
+Loxodonta_africana,Bwindi Impenetrable Forest,BIF,Loxodonta,Mammalia,Loxodonta_africana,Loxodonta_africana
+Mellivora_capensis,Bwindi Impenetrable Forest,BIF,Mellivora,Mammalia,Mellivora_capensis,Mellivora_capensis
+Nandinia_binotata,Bwindi Impenetrable Forest,BIF,Nandinia,Mammalia,Nandinia_binotata,Nandinia_binotata
+Pan_troglodytes,Bwindi Impenetrable Forest,BIF,Pan,Mammalia,Pan_troglodytes,Pan_troglodytes
+Papio_anubis,Bwindi Impenetrable Forest,BIF,Papio,Mammalia,Papio_anubis,Papio_anubis
+Phataginus_tricuspis,Bwindi Impenetrable Forest,BIF,Phataginus,Mammalia,Phataginus_tricuspis,Phataginus_tricuspis
+Potamochoerus_larvatus,Bwindi Impenetrable Forest,BIF,Potamochoerus,Mammalia,Potamochoerus_larvatus,Potamochoerus_larvatus
+Thryonomys_gregorianus,Bwindi Impenetrable Forest,BIF,Thryonomys,Mammalia,Thryonomys_gregorianus,Thryonomys_gregorianus
+Thryonomys_swinderianus,Bwindi Impenetrable Forest,BIF,Thryonomys,Mammalia,Thryonomys_swinderianus,Thryonomys_swinderianus
+Tragelaphus_scriptus,Bwindi Impenetrable Forest,BIF,Tragelaphus,Mammalia,Tragelaphus_scriptus,Tragelaphus_scriptus
+Tragelaphus_spekii,Bwindi Impenetrable Forest,BIF,Tragelaphus,Mammalia,Tragelaphus_spekii,Tragelaphus_spekii
+Atelocynus_microtis,Caxiuanã,CAX,Atelocynus,Mammalia,Atelocynus_microtis,Atelocynus_microtis
+Cabassous_unicinctus,Caxiuanã,CAX,Cabassous,Mammalia,Cabassous_unicinctus,Cabassous_unicinctus
+Crypturellus_strigulosus,Caxiuanã,CAX,Crypturellus,Aves,Crypturellus_strigulosus,Crypturellus_strigulosus
+Crypturellus_variegatus,Caxiuanã,CAX,Crypturellus,Aves,Crypturellus_variegatus,Crypturellus_variegatus
+Cuniculus_paca,Caxiuanã,CAX,Cuniculus,Mammalia,Cuniculus_paca,Cuniculus_paca
+Dasyprocta_leporina,Caxiuanã,CAX,Dasyprocta,Mammalia,Dasyprocta_leporina,Dasyprocta_leporina
+Dasypus_kappleri,Caxiuanã,CAX,Dasypus,Mammalia,Dasypus_kappleri,Dasypus_kappleri
+Dasypus_novemcinctus,Caxiuanã,CAX,Dasypus,Mammalia,Dasypus_novemcinctus,Dasypus_novemcinctus
+Didelphis_marsupialis,Caxiuanã,CAX,Didelphis,Mammalia,Didelphis_marsupialis,Didelphis_marsupialis
+Eira_barbara,Caxiuanã,CAX,Eira,Mammalia,Eira_barbara,Eira_barbara
+Geotrygon_montana,Caxiuanã,CAX,Geotrygon,Aves,Geotrygon_montana,Geotrygon_montana
+Puma_yagouaroundi,Caxiuanã,CAX,Puma,Mammalia,Herpailurus_yagouaroundi,Herpailurus_yagouaroundi
+Leopardus_pardalis,Caxiuanã,CAX,Leopardus,Mammalia,Leopardus_pardalis,Leopardus_pardalis
+Leopardus_wiedii,Caxiuanã,CAX,Leopardus,Mammalia,Leopardus_wiedii,Leopardus_wiedii
+Mazama_americana,Caxiuanã,CAX,Mazama,Mammalia,Mazama_americana,Mazama_americana
+Mazama_nemorivaga,Caxiuanã,CAX,Mazama,Mammalia,Mazama_nemorivaga,Mazama_nemorivaga
+Metachirus_nudicaudatus,Caxiuanã,CAX,Metachirus,Mammalia,Metachirus_nudicaudatus,Metachirus_nudicaudatus
+Mitu_tuberosum,Caxiuanã,CAX,Mitu,Aves,Mitu_tuberosum,Mitu_tuberosum
+Myrmecophaga_tridactyla,Caxiuanã,CAX,Myrmecophaga,Mammalia,Myrmecophaga_tridactyla,Myrmecophaga_tridactyla
+Nasua_nasua,Caxiuanã,CAX,Nasua,Mammalia,Nasua_nasua,Nasua_nasua
+Panthera_onca,Caxiuanã,CAX,Panthera,Mammalia,Panthera_onca,Panthera_onca
+Pecari_tajacu,Caxiuanã,CAX,Pecari,Mammalia,Pecari_tajacu,Pecari_tajacu
+Penelope_pileata,Caxiuanã,CAX,Penelope,Aves,Penelope_pileata,Penelope_pileata
+Penelope_superciliaris,Caxiuanã,CAX,Penelope,Aves,Penelope_superciliaris,Penelope_superciliaris
+Priodontes_maximus,Caxiuanã,CAX,Priodontes,Mammalia,Priodontes_maximus,Priodontes_maximus
+Psophia_viridis,Caxiuanã,CAX,Psophia,Aves,Psophia_viridis,Psophia_viridis
+Puma_concolor,Caxiuanã,CAX,Puma,Mammalia,Puma_concolor,Puma_concolor
+Tamandua_tetradactyla,Caxiuanã,CAX,Tamandua,Mammalia,Tamandua_tetradactyla,Tamandua_tetradactyla
+Tapirus_terrestris,Caxiuanã,CAX,Tapirus,Mammalia,Tapirus_terrestris,Tapirus_terrestris
+Tayassu_pecari,Caxiuanã,CAX,Tayassu,Mammalia,Tayassu_pecari,Tayassu_pecari
+Tinamus_guttatus,Caxiuanã,CAX,Tinamus,Aves,Tinamus_guttatus,Tinamus_guttatus
+Tinamus_major,Caxiuanã,CAX,Tinamus,Aves,Tinamus_major,Tinamus_major
+Tinamus_tao,Caxiuanã,CAX,Tinamus,Aves,Tinamus_tao,Tinamus_tao
+Aramides_cajaneus,Cocha Cashu - Manu National Park,COU,Aramides,Aves,Aramides_cajanea,Aramides_cajanea
+Atelocynus_microtis,Cocha Cashu - Manu National Park,COU,Atelocynus,Mammalia,Atelocynus_microtis,Atelocynus_microtis
+Baryphthengus_martii,Cocha Cashu - Manu National Park,COU,Baryphthengus,Aves,Baryphthengus_martii,Baryphthengus_martii
+Crypturellus_bartletti,Cocha Cashu - Manu National Park,COU,Crypturellus,Aves,Crypturellus_bartletti,Crypturellus_bartletti
+Crypturellus_cinereus,Cocha Cashu - Manu National Park,COU,Crypturellus,Aves,Crypturellus_cinereus,Crypturellus_cinereus
+Crypturellus_soui,Cocha Cashu - Manu National Park,COU,Crypturellus,Aves,Crypturellus_soui,Crypturellus_soui
+Crypturellus_undulatus,Cocha Cashu - Manu National Park,COU,Crypturellus,Aves,Crypturellus_undulatus,Crypturellus_undulatus
+Crypturellus_variegatus,Cocha Cashu - Manu National Park,COU,Crypturellus,Aves,Crypturellus_variegatus,Crypturellus_variegatus
+Cuniculus_paca,Cocha Cashu - Manu National Park,COU,Cuniculus,Mammalia,Cuniculus_paca,Cuniculus_paca
+Dasyprocta_punctata,Cocha Cashu - Manu National Park,COU,Dasyprocta,Mammalia,Dasyprocta_punctata,Dasyprocta_punctata
+Dasypus_kappleri,Cocha Cashu - Manu National Park,COU,Dasypus,Mammalia,Dasypus_kappleri,Dasypus_kappleri
+Dasypus_novemcinctus,Cocha Cashu - Manu National Park,COU,Dasypus,Mammalia,Dasypus_novemcinctus,Dasypus_novemcinctus
+Didelphis_marsupialis,Cocha Cashu - Manu National Park,COU,Didelphis,Mammalia,Didelphis_marsupialis,Didelphis_marsupialis
+Eira_barbara,Cocha Cashu - Manu National Park,COU,Eira,Mammalia,Eira_barbara,Eira_barbara
+Geotrygon_montana,Cocha Cashu - Manu National Park,COU,Geotrygon,Aves,Geotrygon_montana,Geotrygon_montana
+Puma_yagouaroundi,Cocha Cashu - Manu National Park,COU,Puma,Mammalia,Herpailurus_yagouaroundi,Herpailurus_yagouaroundi
+Hydrochoerus_hydrochaeris,Cocha Cashu - Manu National Park,COU,Hydrochoerus,Mammalia,Hydrochoerus_hydrochaeris,Hydrochoerus_hydrochaeris
+Leopardus_pardalis,Cocha Cashu - Manu National Park,COU,Leopardus,Mammalia,Leopardus_pardalis,Leopardus_pardalis
+Leopardus_tigrinus,Cocha Cashu - Manu National Park,COU,Leopardus,Mammalia,Leopardus_tigrinus,Leopardus_tigrinus
+Leopardus_wiedii,Cocha Cashu - Manu National Park,COU,Leopardus,Mammalia,Leopardus_wiedii,Leopardus_wiedii
+Leptotila_rufaxilla,Cocha Cashu - Manu National Park,COU,Leptotila,Aves,Leptotila_rufaxilla,Leptotila_rufaxilla
+Mazama_americana,Cocha Cashu - Manu National Park,COU,Mazama,Mammalia,Mazama_americana,Mazama_americana
+Mitu_tuberosum,Cocha Cashu - Manu National Park,COU,Mitu,Aves,Mitu_tuberosum,Mitu_tuberosum
+Myoprocta_pratti,Cocha Cashu - Manu National Park,COU,Myoprocta,Mammalia,Myoprocta_pratti,Myoprocta_pratti
+Myrmecophaga_tridactyla,Cocha Cashu - Manu National Park,COU,Myrmecophaga,Mammalia,Myrmecophaga_tridactyla,Myrmecophaga_tridactyla
+Nasua_nasua,Cocha Cashu - Manu National Park,COU,Nasua,Mammalia,Nasua_nasua,Nasua_nasua
+Neomorphus_geoffroyi,Cocha Cashu - Manu National Park,COU,Neomorphus,Aves,Neomorphus_geoffroyi,Neomorphus_geoffroyi
+Odontophorus_stellatus,Cocha Cashu - Manu National Park,COU,Odontophorus,Aves,Odontophorus_stellatus,Odontophorus_stellatus
+Panthera_onca,Cocha Cashu - Manu National Park,COU,Panthera,Mammalia,Panthera_onca,Panthera_onca
+Pecari_tajacu,Cocha Cashu - Manu National Park,COU,Pecari,Mammalia,Pecari_tajacu,Pecari_tajacu
+Penelope_jacquacu,Cocha Cashu - Manu National Park,COU,Penelope,Aves,Penelope_jacquacu,Penelope_jacquacu
+Philander_opossum,Cocha Cashu - Manu National Park,COU,Philander,Mammalia,Philander_opossum,Philander_opossum
+Priodontes_maximus,Cocha Cashu - Manu National Park,COU,Priodontes,Mammalia,Priodontes_maximus,Priodontes_maximus
+Procyon_cancrivorus,Cocha Cashu - Manu National Park,COU,Procyon,Mammalia,Procyon_cancrivorus,Procyon_cancrivorus
+Proechimys_brevicauda,Cocha Cashu - Manu National Park,COU,Proechimys,Mammalia,Proechimys_brevicauda,Proechimys_brevicauda
+Psophia_leucoptera,Cocha Cashu - Manu National Park,COU,Psophia,Aves,Psophia_leucoptera,Psophia_leucoptera
+Pteronura_brasiliensis,Cocha Cashu - Manu National Park,COU,Pteronura,Mammalia,Pteronura_brasiliensis,Pteronura_brasiliensis
+Puma_concolor,Cocha Cashu - Manu National Park,COU,Puma,Mammalia,Puma_concolor,Puma_concolor
+Sciurus_ignitus,Cocha Cashu - Manu National Park,COU,Sciurus,Mammalia,Sciurus_ignitus,Sciurus_ignitus
+Sciurus_igniventris,Cocha Cashu - Manu National Park,COU,Sciurus,Mammalia,Sciurus_igniventris,Sciurus_igniventris
+Sciurus_spadiceus,Cocha Cashu - Manu National Park,COU,Sciurus,Mammalia,Sciurus_spadiceus,Sciurus_spadiceus
+Sylvilagus_brasiliensis,Cocha Cashu - Manu National Park,COU,Sylvilagus,Mammalia,Sylvilagus_brasiliensis,Sylvilagus_brasiliensis
+Tamandua_tetradactyla,Cocha Cashu - Manu National Park,COU,Tamandua,Mammalia,Tamandua_tetradactyla,Tamandua_tetradactyla
+Tapirus_terrestris,Cocha Cashu - Manu National Park,COU,Tapirus,Mammalia,Tapirus_terrestris,Tapirus_terrestris
+Tayassu_pecari,Cocha Cashu - Manu National Park,COU,Tayassu,Mammalia,Tayassu_pecari,Tayassu_pecari
+Tinamus_guttatus,Cocha Cashu - Manu National Park,COU,Tinamus,Aves,Tinamus_guttatus,Tinamus_guttatus
+Tinamus_major,Cocha Cashu - Manu National Park,COU,Tinamus,Aves,Tinamus_major,Tinamus_major
+Tinamus_tao,Cocha Cashu - Manu National Park,COU,Tinamus,Aves,Tinamus_tao,Tinamus_tao
+Aramides_cajaneus,Central Suriname Nature Reserve,CSN,Aramides,Aves,Aramides_cajanea,Aramides_cajanea
+Cabassous_unicinctus,Central Suriname Nature Reserve,CSN,Cabassous,Mammalia,Cabassous_unicinctus,Cabassous_unicinctus
+Crax_alector,Central Suriname Nature Reserve,CSN,Crax,Aves,Crax_alector,Crax_alector
+Crypturellus_cinereus,Central Suriname Nature Reserve,CSN,Crypturellus,Aves,Crypturellus_cinereus,Crypturellus_cinereus
+Crypturellus_erythropus,Central Suriname Nature Reserve,CSN,Crypturellus,Aves,Crypturellus_erythropus,Crypturellus_erythropus
+Crypturellus_soui,Central Suriname Nature Reserve,CSN,Crypturellus,Aves,Crypturellus_soui,Crypturellus_soui
+Crypturellus_variegatus,Central Suriname Nature Reserve,CSN,Crypturellus,Aves,Crypturellus_variegatus,Crypturellus_variegatus
+Cuniculus_paca,Central Suriname Nature Reserve,CSN,Cuniculus,Mammalia,Cuniculus_paca,Cuniculus_paca
+Dasyprocta_leporina,Central Suriname Nature Reserve,CSN,Dasyprocta,Mammalia,Dasyprocta_leporina,Dasyprocta_leporina
+Dasypus_kappleri,Central Suriname Nature Reserve,CSN,Dasypus,Mammalia,Dasypus_kappleri,Dasypus_kappleri
+Dasypus_novemcinctus,Central Suriname Nature Reserve,CSN,Dasypus,Mammalia,Dasypus_novemcinctus,Dasypus_novemcinctus
+Didelphis_marsupialis,Central Suriname Nature Reserve,CSN,Didelphis,Mammalia,Didelphis_marsupialis,Didelphis_marsupialis
+Eira_barbara,Central Suriname Nature Reserve,CSN,Eira,Mammalia,Eira_barbara,Eira_barbara
+Geotrygon_montana,Central Suriname Nature Reserve,CSN,Geotrygon,Aves,Geotrygon_montana,Geotrygon_montana
+Puma_yagouaroundi,Central Suriname Nature Reserve,CSN,Puma,Mammalia,Herpailurus_yagouaroundi,Herpailurus_yagouaroundi
+Leopardus_pardalis,Central Suriname Nature Reserve,CSN,Leopardus,Mammalia,Leopardus_pardalis,Leopardus_pardalis
+Leopardus_tigrinus,Central Suriname Nature Reserve,CSN,Leopardus,Mammalia,Leopardus_tigrinus,Leopardus_tigrinus
+Leopardus_wiedii,Central Suriname Nature Reserve,CSN,Leopardus,Mammalia,Leopardus_wiedii,Leopardus_wiedii
+Leptotila_rufaxilla,Central Suriname Nature Reserve,CSN,Leptotila,Aves,Leptotila_rufaxilla,Leptotila_rufaxilla
+Mazama_americana,Central Suriname Nature Reserve,CSN,Mazama,Mammalia,Mazama_americana,Mazama_americana
+Mazama_nemorivaga,Central Suriname Nature Reserve,CSN,Mazama,Mammalia,Mazama_nemorivaga,Mazama_nemorivaga
+Metachirus_nudicaudatus,Central Suriname Nature Reserve,CSN,Metachirus,Mammalia,Metachirus_nudicaudatus,Metachirus_nudicaudatus
+Myoprocta_acouchy,Central Suriname Nature Reserve,CSN,Myoprocta,Mammalia,Myoprocta_acouchy,Myoprocta_acouchy
+Myrmecophaga_tridactyla,Central Suriname Nature Reserve,CSN,Myrmecophaga,Mammalia,Myrmecophaga_tridactyla,Myrmecophaga_tridactyla
+Nasua_nasua,Central Suriname Nature Reserve,CSN,Nasua,Mammalia,Nasua_nasua,Nasua_nasua
+Odocoileus_virginianus,Central Suriname Nature Reserve,CSN,Odocoileus,Mammalia,Odocoileus_virginianus,Odocoileus_virginianus
+Odontophorus_gujanensis,Central Suriname Nature Reserve,CSN,Odontophorus,Aves,Odontophorus_gujanensis,Odontophorus_gujanensis
+Panthera_onca,Central Suriname Nature Reserve,CSN,Panthera,Mammalia,Panthera_onca,Panthera_onca
+Pecari_tajacu,Central Suriname Nature Reserve,CSN,Pecari,Mammalia,Pecari_tajacu,Pecari_tajacu
+Penelope_jacquacu,Central Suriname Nature Reserve,CSN,Penelope,Aves,Penelope_jacquacu,Penelope_jacquacu
+Philander_opossum,Central Suriname Nature Reserve,CSN,Philander,Mammalia,Philander_opossum,Philander_opossum
+Priodontes_maximus,Central Suriname Nature Reserve,CSN,Priodontes,Mammalia,Priodontes_maximus,Priodontes_maximus
+Procyon_cancrivorus,Central Suriname Nature Reserve,CSN,Procyon,Mammalia,Procyon_cancrivorus,Procyon_cancrivorus
+Proechimys_cuvieri,Central Suriname Nature Reserve,CSN,Proechimys,Mammalia,Proechimys_cuvieri,Proechimys_cuvieri
+Proechimys_guyannensis,Central Suriname Nature Reserve,CSN,Proechimys,Mammalia,Proechimys_guyannensis,Proechimys_guyannensis
+Psophia_crepitans,Central Suriname Nature Reserve,CSN,Psophia,Aves,Psophia_crepitans,Psophia_crepitans
+Puma_concolor,Central Suriname Nature Reserve,CSN,Puma,Mammalia,Puma_concolor,Puma_concolor
+Speothos_venaticus,Central Suriname Nature Reserve,CSN,Speothos,Mammalia,Speothos_venaticus,Speothos_venaticus
+Tamandua_tetradactyla,Central Suriname Nature Reserve,CSN,Tamandua,Mammalia,Tamandua_tetradactyla,Tamandua_tetradactyla
+Tapirus_terrestris,Central Suriname Nature Reserve,CSN,Tapirus,Mammalia,Tapirus_terrestris,Tapirus_terrestris
+Tayassu_pecari,Central Suriname Nature Reserve,CSN,Tayassu,Mammalia,Tayassu_pecari,Tayassu_pecari
+Tinamus_major,Central Suriname Nature Reserve,CSN,Tinamus,Aves,Tinamus_major,Tinamus_major
+Agelastes_niger,Korup National Park,KRP,Agelastes,Aves,Agelastes_niger,Agelastes_niger
+Atherurus_africanus,Korup National Park,KRP,Atherurus,Mammalia,Atherurus_africanus,Atherurus_africanus
+Atilax_paludinosus,Korup National Park,KRP,Atilax,Mammalia,Atilax_paludinosus,Atilax_paludinosus
+Bdeogale_nigripes,Korup National Park,KRP,Bdeogale,Mammalia,Bdeogale_nigripes,Bdeogale_nigripes
+Canirallus_oculeus,Korup National Park,KRP,Canirallus,Aves,Canirallus_oculeus,Canirallus_oculeus
+Cephalophus_ogilbyi,Korup National Park,KRP,Cephalophus,Mammalia,Cephalophus_ogilbyi,Cephalophus_ogilbyi
+Cephalophus_silvicultor,Korup National Park,KRP,Cephalophus,Mammalia,Cephalophus_silvicultor,Cephalophus_silvicultor
+Cercocebus_torquatus,Korup National Park,KRP,Cercocebus,Mammalia,Cercocebus_torquatus,Cercocebus_torquatus
+Cercopithecus_nictitans,Korup National Park,KRP,Cercopithecus,Mammalia,Cercopithecus_nictitans,Cercopithecus_nictitans
+Civettictis_civetta,Korup National Park,KRP,Civettictis,Mammalia,Civettictis_civetta,Civettictis_civetta
+Cricetomys_emini,Korup National Park,KRP,Cricetomys,Mammalia,Cricetomys_emini,Cricetomys_emini
+Crossarchus_obscurus,Korup National Park,KRP,Crossarchus,Mammalia,Crossarchus_obscurus,Crossarchus_obscurus
+Francolinus_lathami,Korup National Park,KRP,Francolinus,Aves,Francolinus_lathami,Francolinus_lathami
+Funisciurus_anerythrus,Korup National Park,KRP,Funisciurus,Mammalia,Funisciurus_anerythrus,Funisciurus_anerythrus
+Funisciurus_leucogenys,Korup National Park,KRP,Funisciurus,Mammalia,Funisciurus_leucogenys,Funisciurus_leucogenys
+Funisciurus_pyrropus,Korup National Park,KRP,Funisciurus,Mammalia,Funisciurus_pyrropus,Funisciurus_pyrropus
+Genetta_servalina,Korup National Park,KRP,Genetta,Mammalia,Genetta_servalina,Genetta_servalina
+Herpestes_naso,Korup National Park,KRP,Herpestes,Mammalia,Herpestes_naso,Herpestes_naso
+Himantornis_haematopus,Korup National Park,KRP,Himantornis,Aves,Himantornis_haematopus,Himantornis_haematopus
+Hyemoschus_aquaticus,Korup National Park,KRP,Hyemoschus,Mammalia,Hyemoschus_aquaticus,Hyemoschus_aquaticus
+Loxodonta_africana,Korup National Park,KRP,Loxodonta,Mammalia,Loxodonta_africana,Loxodonta_africana
+Mandrillus_leucophaeus,Korup National Park,KRP,Mandrillus,Mammalia,Mandrillus_leucophaeus,Mandrillus_leucophaeus
+Nandinia_binotata,Korup National Park,KRP,Nandinia,Mammalia,Nandinia_binotata,Nandinia_binotata
+Pan_troglodytes,Korup National Park,KRP,Pan,Mammalia,Pan_troglodytes,Pan_troglodytes
+Phataginus_tricuspis,Korup National Park,KRP,Phataginus,Mammalia,Phataginus_tricuspis,Phataginus_tricuspis
+Philantomba_monticola,Korup National Park,KRP,Philantomba,Mammalia,Philantomba_monticola,Philantomba_monticola
+Picathartes_oreas,Korup National Park,KRP,Picathartes,Aves,Picathartes_oreas,Picathartes_oreas
+Potamochoerus_porcus,Korup National Park,KRP,Potamochoerus,Mammalia,Potamochoerus_porcus,Potamochoerus_porcus
+Thryonomys_swinderianus,Korup National Park,KRP,Thryonomys,Mammalia,Thryonomys_swinderianus,Thryonomys_swinderianus
+Turtur_brehmeri,Korup National Park,KRP,Turtur,Aves,Turtur_brehmeri,Turtur_brehmeri
+Cabassous_unicinctus,Manaus,MAS,Cabassous,Mammalia,Cabassous_unicinctus,Cabassous_unicinctus
+Crax_alector,Manaus,MAS,Crax,Aves,Crax_alector,Crax_alector
+Crypturellus_variegatus,Manaus,MAS,Crypturellus,Aves,Crypturellus_variegatus,Crypturellus_variegatus
+Cuniculus_paca,Manaus,MAS,Cuniculus,Mammalia,Cuniculus_paca,Cuniculus_paca
+Dasyprocta_leporina,Manaus,MAS,Dasyprocta,Mammalia,Dasyprocta_leporina,Dasyprocta_leporina
+Dasypus_novemcinctus,Manaus,MAS,Dasypus,Mammalia,Dasypus_novemcinctus,Dasypus_novemcinctus
+Didelphis_marsupialis,Manaus,MAS,Didelphis,Mammalia,Didelphis_marsupialis,Didelphis_marsupialis
+Eira_barbara,Manaus,MAS,Eira,Mammalia,Eira_barbara,Eira_barbara
+Geotrygon_montana,Manaus,MAS,Geotrygon,Aves,Geotrygon_montana,Geotrygon_montana
+Puma_yagouaroundi,Manaus,MAS,Puma,Mammalia,Herpailurus_yagouaroundi,Herpailurus_yagouaroundi
+Leopardus_pardalis,Manaus,MAS,Leopardus,Mammalia,Leopardus_pardalis,Leopardus_pardalis
+Leopardus_wiedii,Manaus,MAS,Leopardus,Mammalia,Leopardus_wiedii,Leopardus_wiedii
+Leptotila_verreauxi,Manaus,MAS,Leptotila,Aves,Leptotila_verreauxi,Leptotila_verreauxi
+Mazama_americana,Manaus,MAS,Mazama,Mammalia,Mazama_americana,Mazama_americana
+Mazama_nemorivaga,Manaus,MAS,Mazama,Mammalia,Mazama_nemorivaga,Mazama_nemorivaga
+Metachirus_nudicaudatus,Manaus,MAS,Metachirus,Mammalia,Metachirus_nudicaudatus,Metachirus_nudicaudatus
+Myoprocta_acouchy,Manaus,MAS,Myoprocta,Mammalia,Myoprocta_acouchy,Myoprocta_acouchy
+Myrmecophaga_tridactyla,Manaus,MAS,Myrmecophaga,Mammalia,Myrmecophaga_tridactyla,Myrmecophaga_tridactyla
+Nasua_nasua,Manaus,MAS,Nasua,Mammalia,Nasua_nasua,Nasua_nasua
+Odontophorus_gujanensis,Manaus,MAS,Odontophorus,Aves,Odontophorus_gujanensis,Odontophorus_gujanensis
+Panthera_onca,Manaus,MAS,Panthera,Mammalia,Panthera_onca,Panthera_onca
+Pecari_tajacu,Manaus,MAS,Pecari,Mammalia,Pecari_tajacu,Pecari_tajacu
+Philander_opossum,Manaus,MAS,Philander,Mammalia,Philander_opossum,Philander_opossum
+Psophia_crepitans,Manaus,MAS,Psophia,Aves,Psophia_crepitans,Psophia_crepitans
+Puma_concolor,Manaus,MAS,Puma,Mammalia,Puma_concolor,Puma_concolor
+Tamandua_tetradactyla,Manaus,MAS,Tamandua,Mammalia,Tamandua_tetradactyla,Tamandua_tetradactyla
+Tapirus_terrestris,Manaus,MAS,Tapirus,Mammalia,Tapirus_terrestris,Tapirus_terrestris
+Tayassu_pecari,Manaus,MAS,Tayassu,Mammalia,Tayassu_pecari,Tayassu_pecari
+Tinamus_major,Manaus,MAS,Tinamus,Aves,Tinamus_major,Tinamus_major
+Arborophila_chloropus,Nam Kading,NAK,Arborophila,Aves,Arborophila_chloropus,Arborophila_chloropus
+Arctictis_binturong,Nam Kading,NAK,Arctictis,Mammalia,Arctictis_binturong,Arctictis_binturong
+Arctonyx_collaris,Nam Kading,NAK,Arctonyx,Mammalia,Arctonyx_collaris,Arctonyx_collaris
+Atherurus_macrourus,Nam Kading,NAK,Atherurus,Mammalia,Atherurus_macrourus,Atherurus_macrourus
+Capricornis_milneedwardsii,Nam Kading,NAK,Capricornis,Mammalia,Capricornis_sumatraensis,Capricornis_milneedwardsii
+Pardofelis_temminckii,Nam Kading,NAK,Pardofelis,Mammalia,Catopuma_temminckii,Catopuma_temminckii
+Chalcophaps_indica,Nam Kading,NAK,Chalcophaps,Aves,Chalcophaps_indica,Chalcophaps_indica
+Cuon_alpinus,Nam Kading,NAK,Cuon,Mammalia,Cuon_alpinus,Cuon_alpinus
+Francolinus_pintadeanus,Nam Kading,NAK,Francolinus,Aves,Francolinus_pintadeanus,Francolinus_pintadeanus
+Gallus_gallus,Nam Kading,NAK,Gallus,Aves,Gallus_gallus,Gallus_gallus
+Helarctos_malayanus,Nam Kading,NAK,Helarctos,Mammalia,Helarctos_malayanus,Helarctos_malayanus
+Herpestes_urva,Nam Kading,NAK,Herpestes,Mammalia,Herpestes_urva,Herpestes_urva
+Hystrix_brachyura,Nam Kading,NAK,Hystrix,Mammalia,Hystrix_brachyura,Hystrix_brachyura
+Leopoldamys_sabanus,Nam Kading,NAK,Leopoldamys,Mammalia,Leopoldamys_sabanus,Leopoldamys_sabanus
+Lophura_diardi,Nam Kading,NAK,Lophura,Aves,Lophura_diardi,Lophura_diardi
+Lophura_nycthemera,Nam Kading,NAK,Lophura,Aves,Lophura_nycthemera,Lophura_nycthemera
+Macaca_arctoides,Nam Kading,NAK,Macaca,Mammalia,Macaca_arctoides,Macaca_arctoides
+Macaca_assamensis,Nam Kading,NAK,Macaca,Mammalia,Macaca_assamensis,Macaca_assamensis
+Macaca_leonina,Nam Kading,NAK,Macaca,Mammalia,Macaca_leonina,Macaca_leonina
+Manis_javanica,Nam Kading,NAK,Manis,Mammalia,Manis_javanica,Manis_javanica
+Martes_flavigula,Nam Kading,NAK,Martes,Mammalia,Martes_flavigula,Martes_flavigula
+Melogale_personata,Nam Kading,NAK,Melogale,Mammalia,Melogale_personata,Melogale_personata
+Paradoxurus_hermaphroditus,Nam Kading,NAK,Paradoxurus,Mammalia,Paradoxurus_hermaphroditus,Paradoxurus_hermaphroditus
+Pardofelis_marmorata,Nam Kading,NAK,Pardofelis,Mammalia,Pardofelis_marmorata,Pardofelis_marmorata
+Polyplectron_bicalcaratum,Nam Kading,NAK,Polyplectron,Aves,Polyplectron_bicalcaratum,Polyplectron_bicalcaratum
+Prionailurus_bengalensis,Nam Kading,NAK,Prionailurus,Mammalia,Prionailurus_bengalensis,Prionailurus_bengalensis
+Sus_scrofa,Nam Kading,NAK,Sus,Mammalia,Sus_scrofa,Sus_scrofa
+Tragulus_kanchil,Nam Kading,NAK,Tragulus,Mammalia,Tragulus_kanchil,Tragulus_kanchil
+Viverra_zibetha,Nam Kading,NAK,Viverra,Mammalia,Viverra_zibetha,Viverra_zibetha
+Agelastes_niger,Nouabalé Ndoki,NNN,Agelastes,Aves,Agelastes_niger,Agelastes_niger
+Atherurus_africanus,Nouabalé Ndoki,NNN,Atherurus,Mammalia,Atherurus_africanus,Atherurus_africanus
+Atilax_paludinosus,Nouabalé Ndoki,NNN,Atilax,Mammalia,Atilax_paludinosus,Atilax_paludinosus
+Bdeogale_nigripes,Nouabalé Ndoki,NNN,Bdeogale,Mammalia,Bdeogale_nigripes,Bdeogale_nigripes
+Caracal_aurata,Nouabalé Ndoki,NNN,Caracal,Mammalia,Caracal_aurata,Caracal_aurata
+Cephalophus_callipygus,Nouabalé Ndoki,NNN,Cephalophus,Mammalia,Cephalophus_callipygus,Cephalophus_callipygus
+Cephalophus_dorsalis,Nouabalé Ndoki,NNN,Cephalophus,Mammalia,Cephalophus_dorsalis,Cephalophus_dorsalis
+Cephalophus_leucogaster,Nouabalé Ndoki,NNN,Cephalophus,Mammalia,Cephalophus_leucogaster,Cephalophus_leucogaster
+Cephalophus_nigrifrons,Nouabalé Ndoki,NNN,Cephalophus,Mammalia,Cephalophus_nigrifrons,Cephalophus_nigrifrons
+Cephalophus_silvicultor,Nouabalé Ndoki,NNN,Cephalophus,Mammalia,Cephalophus_silvicultor,Cephalophus_silvicultor
+Cercocebus_agilis,Nouabalé Ndoki,NNN,Cercocebus,Mammalia,Cercocebus_agilis,Cercocebus_agilis
+Cercopithecus_nictitans,Nouabalé Ndoki,NNN,Cercopithecus,Mammalia,Cercopithecus_nictitans,Cercopithecus_nictitans
+Civettictis_civetta,Nouabalé Ndoki,NNN,Civettictis,Mammalia,Civettictis_civetta,Civettictis_civetta
+Cricetomys_emini,Nouabalé Ndoki,NNN,Cricetomys,Mammalia,Cricetomys_emini,Cricetomys_emini
+Cricetomys_gambianus,Nouabalé Ndoki,NNN,Cricetomys,Mammalia,Cricetomys_gambianus,Cricetomys_gambianus
+Francolinus_lathami,Nouabalé Ndoki,NNN,Francolinus,Aves,Francolinus_lathami,Francolinus_lathami
+Funisciurus_lemniscatus,Nouabalé Ndoki,NNN,Funisciurus,Mammalia,Funisciurus_lemniscatus,Funisciurus_lemniscatus
+Funisciurus_pyrropus,Nouabalé Ndoki,NNN,Funisciurus,Mammalia,Funisciurus_pyrropus,Funisciurus_pyrropus
+Genetta_servalina,Nouabalé Ndoki,NNN,Genetta,Mammalia,Genetta_servalina,Genetta_servalina
+Gorilla_gorilla,Nouabalé Ndoki,NNN,Gorilla,Mammalia,Gorilla_gorilla,Gorilla_gorilla
+Guttera_plumifera,Nouabalé Ndoki,NNN,Guttera,Aves,Guttera_plumifera,Guttera_plumifera
+Herpestes_naso,Nouabalé Ndoki,NNN,Herpestes,Mammalia,Herpestes_naso,Herpestes_naso
+Hyemoschus_aquaticus,Nouabalé Ndoki,NNN,Hyemoschus,Mammalia,Hyemoschus_aquaticus,Hyemoschus_aquaticus
+Hylochoerus_meinertzhageni,Nouabalé Ndoki,NNN,Hylochoerus,Mammalia,Hylochoerus_meinertzhageni,Hylochoerus_meinertzhageni
+Loxodonta_africana,Nouabalé Ndoki,NNN,Loxodonta,Mammalia,Loxodonta_africana,Loxodonta_africana
+Mellivora_capensis,Nouabalé Ndoki,NNN,Mellivora,Mammalia,Mellivora_capensis,Mellivora_capensis
+Nandinia_binotata,Nouabalé Ndoki,NNN,Nandinia,Mammalia,Nandinia_binotata,Nandinia_binotata
+Orycteropus_afer,Nouabalé Ndoki,NNN,Orycteropus,Mammalia,Orycteropus_afer,Orycteropus_afer
+Pan_troglodytes,Nouabalé Ndoki,NNN,Pan,Mammalia,Pan_troglodytes,Pan_troglodytes
+Panthera_pardus,Nouabalé Ndoki,NNN,Panthera,Mammalia,Panthera_pardus,Panthera_pardus
+Phataginus_tricuspis,Nouabalé Ndoki,NNN,Phataginus,Mammalia,Phataginus_tricuspis,Phataginus_tricuspis
+Philantomba_monticola,Nouabalé Ndoki,NNN,Philantomba,Mammalia,Philantomba_monticola,Philantomba_monticola
+Potamochoerus_porcus,Nouabalé Ndoki,NNN,Potamochoerus,Mammalia,Potamochoerus_porcus,Potamochoerus_porcus
+Protoxerus_stangeri,Nouabalé Ndoki,NNN,Protoxerus,Mammalia,Protoxerus_stangeri,Protoxerus_stangeri
+Smutsia_gigantea,Nouabalé Ndoki,NNN,Smutsia,Mammalia,Smutsia_gigantea,Smutsia_gigantea
+Syncerus_caffer,Nouabalé Ndoki,NNN,Syncerus,Mammalia,Syncerus_caffer,Syncerus_caffer
+Thryonomys_swinderianus,Nouabalé Ndoki,NNN,Thryonomys,Mammalia,Thryonomys_swinderianus,Thryonomys_swinderianus
+Tragelaphus_eurycerus,Nouabalé Ndoki,NNN,Tragelaphus,Mammalia,Tragelaphus_eurycerus,Tragelaphus_eurycerus
+Tragelaphus_spekii,Nouabalé Ndoki,NNN,Tragelaphus,Mammalia,Tragelaphus_spekii,Tragelaphus_spekii
+Turtur_brehmeri,Nouabalé Ndoki,NNN,Turtur,Aves,Turtur_brehmeri,Turtur_brehmeri
+Arctictis_binturong,Pasoh Forest Reserve,PSH,Arctictis,Mammalia,Arctictis_binturong,Arctictis_binturong
+Argusianus_argus,Pasoh Forest Reserve,PSH,Argusianus,Aves,Argusianus_argus,Argusianus_argus
+Atherurus_macrourus,Pasoh Forest Reserve,PSH,Atherurus,Mammalia,Atherurus_macrourus,Atherurus_macrourus
+Capricornis_sumatraensis,Pasoh Forest Reserve,PSH,Capricornis,Mammalia,Capricornis_sumatraensis,Capricornis_sumatraensis
+Chalcophaps_indica,Pasoh Forest Reserve,PSH,Chalcophaps,Aves,Chalcophaps_indica,Chalcophaps_indica
+Cuon_alpinus,Pasoh Forest Reserve,PSH,Cuon,Mammalia,Cuon_alpinus,Cuon_alpinus
+Echinosorex_gymnura,Pasoh Forest Reserve,PSH,Echinosorex,Mammalia,Echinosorex_gymnura,Echinosorex_gymnura
+Gallus_gallus,Pasoh Forest Reserve,PSH,Gallus,Aves,Gallus_gallus,Gallus_gallus
+Helarctos_malayanus,Pasoh Forest Reserve,PSH,Helarctos,Mammalia,Helarctos_malayanus,Helarctos_malayanus
+Hemigalus_derbyanus,Pasoh Forest Reserve,PSH,Hemigalus,Mammalia,Hemigalus_derbyanus,Hemigalus_derbyanus
+Herpestes_brachyurus,Pasoh Forest Reserve,PSH,Herpestes,Mammalia,Herpestes_brachyurus,Herpestes_brachyurus
+Herpestes_urva,Pasoh Forest Reserve,PSH,Herpestes,Mammalia,Herpestes_urva,Herpestes_urva
+Hystrix_brachyura,Pasoh Forest Reserve,PSH,Hystrix,Mammalia,Hystrix_brachyura,Hystrix_brachyura
+Lariscus_insignis,Pasoh Forest Reserve,PSH,Lariscus,Mammalia,Lariscus_insignis,Lariscus_insignis
+Leopoldamys_sabanus,Pasoh Forest Reserve,PSH,Leopoldamys,Mammalia,Leopoldamys_sabanus,Leopoldamys_sabanus
+Lophura_ignita,Pasoh Forest Reserve,PSH,Lophura,Aves,Lophura_ignita,Lophura_ignita
+Macaca_fascicularis,Pasoh Forest Reserve,PSH,Macaca,Mammalia,Macaca_fascicularis,Macaca_fascicularis
+Macaca_nemestrina,Pasoh Forest Reserve,PSH,Macaca,Mammalia,Macaca_nemestrina,Macaca_nemestrina
+Manis_javanica,Pasoh Forest Reserve,PSH,Manis,Mammalia,Manis_javanica,Manis_javanica
+Martes_flavigula,Pasoh Forest Reserve,PSH,Martes,Mammalia,Martes_flavigula,Martes_flavigula
+Muntiacus_muntjak,Pasoh Forest Reserve,PSH,Muntiacus,Mammalia,Muntiacus_muntjak,Muntiacus_muntjak
+Neofelis_nebulosa,Pasoh Forest Reserve,PSH,Neofelis,Mammalia,Neofelis_nebulosa,Neofelis_nebulosa
+Paguma_larvata,Pasoh Forest Reserve,PSH,Paguma,Mammalia,Paguma_larvata,Paguma_larvata
+Panthera_pardus,Pasoh Forest Reserve,PSH,Panthera,Mammalia,Panthera_pardus,Panthera_pardus
+Pardofelis_marmorata,Pasoh Forest Reserve,PSH,Pardofelis,Mammalia,Pardofelis_marmorata,Pardofelis_marmorata
+Presbytis_siamensis,Pasoh Forest Reserve,PSH,Presbytis,Mammalia,Presbytis_siamensis,Presbytis_siamensis
+Prionailurus_bengalensis,Pasoh Forest Reserve,PSH,Prionailurus,Mammalia,Prionailurus_bengalensis,Prionailurus_bengalensis
+Prionailurus_planiceps,Pasoh Forest Reserve,PSH,Prionailurus,Mammalia,Prionailurus_planiceps,Prionailurus_planiceps
+Prionodon_linsang,Pasoh Forest Reserve,PSH,Prionodon,Mammalia,Prionodon_linsang,Prionodon_linsang
+Rhinosciurus_laticaudatus,Pasoh Forest Reserve,PSH,Rhinosciurus,Mammalia,Rhinosciurus_laticaudatus,Rhinosciurus_laticaudatus
+Rhizomys_sumatrensis,Pasoh Forest Reserve,PSH,Rhizomys,Mammalia,Rhizomys_sumatrensis,Rhizomys_sumatrensis
+Rusa_unicolor,Pasoh Forest Reserve,PSH,Rusa,Mammalia,Rusa_unicolor,Rusa_unicolor
+Sundasciurus_hippurus,Pasoh Forest Reserve,PSH,Sundasciurus,Mammalia,Sundasciurus_hippurus,Sundasciurus_hippurus
+Sus_scrofa,Pasoh Forest Reserve,PSH,Sus,Mammalia,Sus_scrofa,Sus_scrofa
+Tapirus_indicus,Pasoh Forest Reserve,PSH,Tapirus,Mammalia,Tapirus_indicus,Tapirus_indicus
+Tragulus_kanchil,Pasoh Forest Reserve,PSH,Tragulus,Mammalia,Tragulus_kanchil,Tragulus_kanchil
+Tragulus_napu,Pasoh Forest Reserve,PSH,Tragulus,Mammalia,Tragulus_napu,Tragulus_napu
+Tupaia_glis,Pasoh Forest Reserve,PSH,Tupaia,Mammalia,Tupaia_glis,Tupaia_glis
+Viverra_zibetha,Pasoh Forest Reserve,PSH,Viverra,Mammalia,Viverra_zibetha,Viverra_zibetha
+Aplopelia_larvata,Udzungwa,UDZ,Aplopelia,Aves,Aplopelia_larvata,Aplopelia_larvata
+Atilax_paludinosus,Udzungwa,UDZ,Atilax,Mammalia,Atilax_paludinosus,Atilax_paludinosus
+Bdeogale_crassicauda,Udzungwa,UDZ,Bdeogale,Mammalia,Bdeogale_crassicauda,Bdeogale_crassicauda
+Cephalophus_harveyi,Udzungwa,UDZ,Cephalophus,Mammalia,Cephalophus_harveyi,Cephalophus_harveyi
+Cephalophus_spadix,Udzungwa,UDZ,Cephalophus,Mammalia,Cephalophus_spadix,Cephalophus_spadix
+Cercocebus_sanjei,Udzungwa,UDZ,Cercocebus,Mammalia,Cercocebus_sanjei,Cercocebus_sanjei
+Cercopithecus_mitis,Udzungwa,UDZ,Cercopithecus,Mammalia,Cercopithecus_mitis,Cercopithecus_mitis
+Civettictis_civetta,Udzungwa,UDZ,Civettictis,Mammalia,Civettictis_civetta,Civettictis_civetta
+Cricetomys_gambianus,Udzungwa,UDZ,Cricetomys,Mammalia,Cricetomys_gambianus,Cricetomys_gambianus
+Crocuta_crocuta,Udzungwa,UDZ,Crocuta,Mammalia,Crocuta_crocuta,Crocuta_crocuta
+Francolinus_squamatus,Udzungwa,UDZ,Francolinus,Aves,Francolinus_squamatus,Francolinus_squamatus
+Genetta_servalina,Udzungwa,UDZ,Genetta,Mammalia,Genetta_servalina,Genetta_servalina
+Guttera_pucherani,Udzungwa,UDZ,Guttera,Aves,Guttera_pucherani,Guttera_pucherani
+Hystrix_africaeaustralis,Udzungwa,UDZ,Hystrix,Mammalia,Hystrix_africaeaustralis,Hystrix_africaeaustralis
+Leptailurus_serval,Udzungwa,UDZ,Leptailurus,Mammalia,Leptailurus_serval,Leptailurus_serval
+Loxodonta_africana,Udzungwa,UDZ,Loxodonta,Mammalia,Loxodonta_africana,Loxodonta_africana
+Mellivora_capensis,Udzungwa,UDZ,Mellivora,Mammalia,Mellivora_capensis,Mellivora_capensis
+Mungos_mungo,Udzungwa,UDZ,Mungos,Mammalia,Mungos_mungo,Mungos_mungo
+Nandinia_binotata,Udzungwa,UDZ,Nandinia,Mammalia,Nandinia_binotata,Nandinia_binotata
+Nesotragus_moschatus,Udzungwa,UDZ,Nesotragus,Mammalia,Nesotragus_moschatus,Nesotragus_moschatus
+Panthera_pardus,Udzungwa,UDZ,Panthera,Mammalia,Panthera_pardus,Panthera_pardus
+Papio_cynocephalus,Udzungwa,UDZ,Papio,Mammalia,Papio_cynocephalus,Papio_cynocephalus
+Paraxerus_vexillarius,Udzungwa,UDZ,Paraxerus,Mammalia,Paraxerus_vexillarius,Paraxerus_vexillarius
+Petrodromus_tetradactylus,Udzungwa,UDZ,Petrodromus,Mammalia,Petrodromus_tetradactylus,Petrodromus_tetradactylus
+Potamochoerus_larvatus,Udzungwa,UDZ,Potamochoerus,Mammalia,Potamochoerus_larvatus,Potamochoerus_larvatus
+Rhynchocyon_cirnei,Udzungwa,UDZ,Rhynchocyon,Mammalia,Rhynchocyon_cirnei,Rhynchocyon_cirnei
+Rhynchocyon_udzungwensis,Udzungwa,UDZ,Rhynchocyon,Mammalia,Rhynchocyon_udzungwensis,Rhynchocyon_udzungwensis
+Syncerus_caffer,Udzungwa,UDZ,Syncerus,Mammalia,Syncerus_caffer,Syncerus_caffer
+Thryonomys_swinderianus,Udzungwa,UDZ,Thryonomys,Mammalia,Thryonomys_swinderianus,Thryonomys_swinderianus
+Tragelaphus_scriptus,Udzungwa,UDZ,Tragelaphus,Mammalia,Tragelaphus_scriptus,Tragelaphus_scriptus
+Xenoperdix_udzungwensis,Udzungwa,UDZ,Xenoperdix,Aves,Xenoperdix_udzungwensis,Xenoperdix_udzungwensis
+Conepatus_semistriatus,Volcán Barva,VB,Conepatus,Mammalia,Conepatus_semistriatus,Conepatus_semistriatus
+Crax_rubra,Volcán Barva,VB,Crax,Aves,Crax_rubra,Crax_rubra
+Cuniculus_paca,Volcán Barva,VB,Cuniculus,Mammalia,Cuniculus_paca,Cuniculus_paca
+Dasyprocta_punctata,Volcán Barva,VB,Dasyprocta,Mammalia,Dasyprocta_punctata,Dasyprocta_punctata
+Dasypus_novemcinctus,Volcán Barva,VB,Dasypus,Mammalia,Dasypus_novemcinctus,Dasypus_novemcinctus
+Didelphis_marsupialis,Volcán Barva,VB,Didelphis,Mammalia,Didelphis_marsupialis,Didelphis_marsupialis
+Eira_barbara,Volcán Barva,VB,Eira,Mammalia,Eira_barbara,Eira_barbara
+Puma_yagouaroundi,Volcán Barva,VB,Puma,Mammalia,Herpailurus_yagouaroundi,Herpailurus_yagouaroundi
+Leopardus_pardalis,Volcán Barva,VB,Leopardus,Mammalia,Leopardus_pardalis,Leopardus_pardalis
+Leopardus_tigrinus,Volcán Barva,VB,Leopardus,Mammalia,Leopardus_tigrinus,Leopardus_tigrinus
+Leopardus_wiedii,Volcán Barva,VB,Leopardus,Mammalia,Leopardus_wiedii,Leopardus_wiedii
+Mazama_temama,Volcán Barva,VB,Mazama,Mammalia,Mazama_temama,Mazama_temama
+Metachirus_nudicaudatus,Volcán Barva,VB,Metachirus,Mammalia,Metachirus_nudicaudatus,Metachirus_nudicaudatus
+Nasua_narica,Volcán Barva,VB,Nasua,Mammalia,Nasua_narica,Nasua_narica
+Nothocercus_bonapartei,Volcán Barva,VB,Nothocercus,Aves,Nothocercus_bonapartei,Nothocercus_bonapartei
+Odocoileus_virginianus,Volcán Barva,VB,Odocoileus,Mammalia,Odocoileus_virginianus,Odocoileus_virginianus
+Odontophorus_leucolaemus,Volcán Barva,VB,Odontophorus,Aves,Odontophorus_leucolaemus,Odontophorus_leucolaemus
+Panthera_onca,Volcán Barva,VB,Panthera,Mammalia,Panthera_onca,Panthera_onca
+Pecari_tajacu,Volcán Barva,VB,Pecari,Mammalia,Pecari_tajacu,Pecari_tajacu
+Penelope_purpurascens,Volcán Barva,VB,Penelope,Aves,Penelope_purpurascens,Penelope_purpurascens
+Philander_opossum,Volcán Barva,VB,Philander,Mammalia,Philander_opossum,Philander_opossum
+Procyon_lotor,Volcán Barva,VB,Procyon,Mammalia,Procyon_lotor,Procyon_lotor
+Proechimys_semispinosus,Volcán Barva,VB,Proechimys,Mammalia,Proechimys_semispinosus,Proechimys_semispinosus
+Puma_concolor,Volcán Barva,VB,Puma,Mammalia,Puma_concolor,Puma_concolor
+Sciurus_granatensis,Volcán Barva,VB,Sciurus,Mammalia,Sciurus_granatensis,Sciurus_granatensis
+Tamandua_mexicana,Volcán Barva,VB,Tamandua,Mammalia,Tamandua_mexicana,Tamandua_mexicana
+Tapirus_bairdii,Volcán Barva,VB,Tapirus,Mammalia,Tapirus_bairdii,Tapirus_bairdii
+Tinamus_major,Volcán Barva,VB,Tinamus,Aves,Tinamus_major,Tinamus_major
+Atelocynus_microtis,Yanachaga Chimillén National Park,YAN,Atelocynus,Mammalia,Atelocynus_microtis,Atelocynus_microtis
+Cabassous_unicinctus,Yanachaga Chimillén National Park,YAN,Cabassous,Mammalia,Cabassous_unicinctus,Cabassous_unicinctus
+Crypturellus_soui,Yanachaga Chimillén National Park,YAN,Crypturellus,Aves,Crypturellus_soui,Crypturellus_soui
+Cuniculus_paca,Yanachaga Chimillén National Park,YAN,Cuniculus,Mammalia,Cuniculus_paca,Cuniculus_paca
+Dasyprocta_fuliginosa,Yanachaga Chimillén National Park,YAN,Dasyprocta,Mammalia,Dasyprocta_fuliginosa,Dasyprocta_fuliginosa
+Dasypus_kappleri,Yanachaga Chimillén National Park,YAN,Dasypus,Mammalia,Dasypus_kappleri,Dasypus_kappleri
+Dasypus_novemcinctus,Yanachaga Chimillén National Park,YAN,Dasypus,Mammalia,Dasypus_novemcinctus,Dasypus_novemcinctus
+Didelphis_marsupialis,Yanachaga Chimillén National Park,YAN,Didelphis,Mammalia,Didelphis_marsupialis,Didelphis_marsupialis
+Eira_barbara,Yanachaga Chimillén National Park,YAN,Eira,Mammalia,Eira_barbara,Eira_barbara
+Geotrygon_frenata,Yanachaga Chimillén National Park,YAN,Geotrygon,Aves,Geotrygon_frenata,Geotrygon_frenata
+Puma_yagouaroundi,Yanachaga Chimillén National Park,YAN,Puma,Mammalia,Herpailurus_yagouaroundi,Herpailurus_yagouaroundi
+Leopardus_pardalis,Yanachaga Chimillén National Park,YAN,Leopardus,Mammalia,Leopardus_pardalis,Leopardus_pardalis
+Leopardus_wiedii,Yanachaga Chimillén National Park,YAN,Leopardus,Mammalia,Leopardus_wiedii,Leopardus_wiedii
+Mazama_americana,Yanachaga Chimillén National Park,YAN,Mazama,Mammalia,Mazama_americana,Mazama_americana
+Metachirus_nudicaudatus,Yanachaga Chimillén National Park,YAN,Metachirus,Mammalia,Metachirus_nudicaudatus,Metachirus_nudicaudatus
+Mitu_tuberosum,Yanachaga Chimillén National Park,YAN,Mitu,Aves,Mitu_tuberosum,Mitu_tuberosum
+Myrmecophaga_tridactyla,Yanachaga Chimillén National Park,YAN,Myrmecophaga,Mammalia,Myrmecophaga_tridactyla,Myrmecophaga_tridactyla
+Nasua_nasua,Yanachaga Chimillén National Park,YAN,Nasua,Mammalia,Nasua_nasua,Nasua_nasua
+Neomorphus_geoffroyi,Yanachaga Chimillén National Park,YAN,Neomorphus,Aves,Neomorphus_geoffroyi,Neomorphus_geoffroyi
+Panthera_onca,Yanachaga Chimillén National Park,YAN,Panthera,Mammalia,Panthera_onca,Panthera_onca
+Pecari_tajacu,Yanachaga Chimillén National Park,YAN,Pecari,Mammalia,Pecari_tajacu,Pecari_tajacu
+Penelope_jacquacu,Yanachaga Chimillén National Park,YAN,Penelope,Aves,Penelope_jacquacu,Penelope_jacquacu
+Procyon_cancrivorus,Yanachaga Chimillén National Park,YAN,Procyon,Mammalia,Procyon_cancrivorus,Procyon_cancrivorus
+Puma_concolor,Yanachaga Chimillén National Park,YAN,Puma,Mammalia,Puma_concolor,Puma_concolor
+Sciurus_ignitus,Yanachaga Chimillén National Park,YAN,Sciurus,Mammalia,Sciurus_ignitus,Sciurus_ignitus
+Sciurus_spadiceus,Yanachaga Chimillén National Park,YAN,Sciurus,Mammalia,Sciurus_spadiceus,Sciurus_spadiceus
+Speothos_venaticus,Yanachaga Chimillén National Park,YAN,Speothos,Mammalia,Speothos_venaticus,Speothos_venaticus
+Tamandua_tetradactyla,Yanachaga Chimillén National Park,YAN,Tamandua,Mammalia,Tamandua_tetradactyla,Tamandua_tetradactyla
+Tapirus_terrestris,Yanachaga Chimillén National Park,YAN,Tapirus,Mammalia,Tapirus_terrestris,Tapirus_terrestris
+Tinamus_guttatus,Yanachaga Chimillén National Park,YAN,Tinamus,Aves,Tinamus_guttatus,Tinamus_guttatus
+Tinamus_major,Yanachaga Chimillén National Park,YAN,Tinamus,Aves,Tinamus_major,Tinamus_major
+Tinamus_tao,Yanachaga Chimillén National Park,YAN,Tinamus,Aves,Tinamus_tao,Tinamus_tao
+Tremarctos_ornatus,Yanachaga Chimillén National Park,YAN,Tremarctos,Mammalia,Tremarctos_ornatus,Tremarctos_ornatus
+Atelocynus_microtis,Yasuni,YAS,Atelocynus,Mammalia,Atelocynus_microtis,Atelocynus_microtis
+Baryphthengus_martii,Yasuni,YAS,Baryphthengus,Aves,Baryphthengus_martii,Baryphthengus_martii
+Crypturellus_bartletti,Yasuni,YAS,Crypturellus,Aves,Crypturellus_bartletti,Crypturellus_bartletti
+Crypturellus_cinereus,Yasuni,YAS,Crypturellus,Aves,Crypturellus_cinereus,Crypturellus_cinereus
+Crypturellus_soui,Yasuni,YAS,Crypturellus,Aves,Crypturellus_soui,Crypturellus_soui
+Crypturellus_undulatus,Yasuni,YAS,Crypturellus,Aves,Crypturellus_undulatus,Crypturellus_undulatus
+Crypturellus_variegatus,Yasuni,YAS,Crypturellus,Aves,Crypturellus_variegatus,Crypturellus_variegatus
+Cuniculus_paca,Yasuni,YAS,Cuniculus,Mammalia,Cuniculus_paca,Cuniculus_paca
+Dasyprocta_fuliginosa,Yasuni,YAS,Dasyprocta,Mammalia,Dasyprocta_fuliginosa,Dasyprocta_fuliginosa
+Dasypus_kappleri,Yasuni,YAS,Dasypus,Mammalia,Dasypus_kappleri,Dasypus_kappleri
+Dasypus_novemcinctus,Yasuni,YAS,Dasypus,Mammalia,Dasypus_novemcinctus,Dasypus_novemcinctus
+Didelphis_marsupialis,Yasuni,YAS,Didelphis,Mammalia,Didelphis_marsupialis,Didelphis_marsupialis
+Eira_barbara,Yasuni,YAS,Eira,Mammalia,Eira_barbara,Eira_barbara
+Galictis_vittata,Yasuni,YAS,Galictis,Mammalia,Galictis_vittata,Galictis_vittata
+Geotrygon_montana,Yasuni,YAS,Geotrygon,Aves,Geotrygon_montana,Geotrygon_montana
+Puma_yagouaroundi,Yasuni,YAS,Puma,Mammalia,Herpailurus_yagouaroundi,Herpailurus_yagouaroundi
+Leopardus_pardalis,Yasuni,YAS,Leopardus,Mammalia,Leopardus_pardalis,Leopardus_pardalis
+Leopardus_wiedii,Yasuni,YAS,Leopardus,Mammalia,Leopardus_wiedii,Leopardus_wiedii
+Leptotila_rufaxilla,Yasuni,YAS,Leptotila,Aves,Leptotila_rufaxilla,Leptotila_rufaxilla
+Leptotila_verreauxi,Yasuni,YAS,Leptotila,Aves,Leptotila_verreauxi,Leptotila_verreauxi
+Mazama_americana,Yasuni,YAS,Mazama,Mammalia,Mazama_americana,Mazama_americana
+Mazama_nemorivaga,Yasuni,YAS,Mazama,Mammalia,Mazama_nemorivaga,Mazama_nemorivaga
+Metachirus_nudicaudatus,Yasuni,YAS,Metachirus,Mammalia,Metachirus_nudicaudatus,Metachirus_nudicaudatus
+Mitu_salvini,Yasuni,YAS,Mitu,Aves,Mitu_salvini,Mitu_salvini
+Myoprocta_pratti,Yasuni,YAS,Myoprocta,Mammalia,Myoprocta_pratti,Myoprocta_pratti
+Myrmecophaga_tridactyla,Yasuni,YAS,Myrmecophaga,Mammalia,Myrmecophaga_tridactyla,Myrmecophaga_tridactyla
+Nasua_nasua,Yasuni,YAS,Nasua,Mammalia,Nasua_nasua,Nasua_nasua
+Neomorphus_geoffroyi,Yasuni,YAS,Neomorphus,Aves,Neomorphus_geoffroyi,Neomorphus_geoffroyi
+Nothocrax_urumutum,Yasuni,YAS,Nothocrax,Aves,Nothocrax_urumutum,Nothocrax_urumutum
+Odontophorus_gujanensis,Yasuni,YAS,Odontophorus,Aves,Odontophorus_gujanensis,Odontophorus_gujanensis
+Panthera_onca,Yasuni,YAS,Panthera,Mammalia,Panthera_onca,Panthera_onca
+Pecari_tajacu,Yasuni,YAS,Pecari,Mammalia,Pecari_tajacu,Pecari_tajacu
+Penelope_jacquacu,Yasuni,YAS,Penelope,Aves,Penelope_jacquacu,Penelope_jacquacu
+Philander_andersoni,Yasuni,YAS,Philander,Mammalia,Philander_andersoni,Philander_andersoni
+Priodontes_maximus,Yasuni,YAS,Priodontes,Mammalia,Priodontes_maximus,Priodontes_maximus
+Procyon_cancrivorus,Yasuni,YAS,Procyon,Mammalia,Procyon_cancrivorus,Procyon_cancrivorus
+Psophia_crepitans,Yasuni,YAS,Psophia,Aves,Psophia_crepitans,Psophia_crepitans
+Puma_concolor,Yasuni,YAS,Puma,Mammalia,Puma_concolor,Puma_concolor
+Sciurus_igniventris,Yasuni,YAS,Sciurus,Mammalia,Sciurus_igniventris,Sciurus_igniventris
+Speothos_venaticus,Yasuni,YAS,Speothos,Mammalia,Speothos_venaticus,Speothos_venaticus
+Sylvilagus_brasiliensis,Yasuni,YAS,Sylvilagus,Mammalia,Sylvilagus_brasiliensis,Sylvilagus_brasiliensis
+Tamandua_tetradactyla,Yasuni,YAS,Tamandua,Mammalia,Tamandua_tetradactyla,Tamandua_tetradactyla
+Tapirus_terrestris,Yasuni,YAS,Tapirus,Mammalia,Tapirus_terrestris,Tapirus_terrestris
+Tayassu_pecari,Yasuni,YAS,Tayassu,Mammalia,Tayassu_pecari,Tayassu_pecari
+Tinamus_guttatus,Yasuni,YAS,Tinamus,Aves,Tinamus_guttatus,Tinamus_guttatus
+Tinamus_major,Yasuni,YAS,Tinamus,Aves,Tinamus_major,Tinamus_major
